@@ -2,7 +2,7 @@
 
 Smart String represents the whole function format with the variable name being indicated within a dollars as $xx$
 * If the variable name within the dollar is an object in the class variable control, then the compiler will look if the data type defined in the class variable control matches with the data type of variable during compilation time (values) and run time (function return & variables). If the criteria match then the values extracted is set to the class variable control.
-* If the variable name within the dollar is represented with a naming convention "statement%d" then this will be treated as a function which will not have a corresponding class variable control and there is no return item from the function. this is purely considered as a place holder to execute a function statement
+* If the variable name within the dollar is represented with a naming convention "freestatement%d" then this will be treated as a function which will not have a corresponding class variable control and there is no return item from the function. this is purely considered as a place holder to execute a function statement
 
 
 #Scan from string options
